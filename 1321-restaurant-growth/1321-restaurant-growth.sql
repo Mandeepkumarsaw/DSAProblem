@@ -21,6 +21,7 @@ SELECT
       WHERE d3.visited_on BETWEEN DATE_SUB(d.visited_on, INTERVAL 6 DAY) AND d.visited_on
     ) / 7, 2
   ) AS average_amount
+  
 FROM (
   SELECT visited_on, SUM(amount) AS amount
   FROM Customer
