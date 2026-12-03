@@ -1,9 +1,15 @@
+WITH cte AS (
+    SELECT
+        person_name,
+        turn,
+        SUM(weight) OVER(
+            ORDER BY turn
+        ) AS running_weight
+    FROM Queue
+)
 SELECT person_name
-FROM (
-    SELECT person_name,
-    SUM(weight) OVER(ORDER BY turn) AS cum_weight
-    FROM Queue     
-) t
-WHERE cum_weight <= 1000
-ORDER BY cum_weight DESC
+FROM cte
+WHERE running_weight <= 1000
+ORDER BY running_weight DESC
 LIMIT 1;
+
