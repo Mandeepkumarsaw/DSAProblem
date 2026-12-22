@@ -185,6 +185,7 @@ If you find this repository helpful:
 | [0811-subdomain-visit-count](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -241,6 +242,7 @@ If you find this repository helpful:
 | [0811-subdomain-visit-count](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
 | [0844-backspace-string-compare](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0844-backspace-string-compare) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -335,6 +337,7 @@ If you find this repository helpful:
 | ------- |
 | [0011-container-with-most-water](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0011-container-with-most-water) |
 | [0410-split-array-largest-sum](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0410-split-array-largest-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -377,6 +380,7 @@ If you find this repository helpful:
 | [0350-intersection-of-two-arrays-ii](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0414-third-maximum-number) |
 | [0792-number-of-matching-subsequences](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0792-number-of-matching-subsequences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Recursion
 |  |
 | ------- |
@@ -422,6 +426,7 @@ If you find this repository helpful:
 | [0169-majority-element](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0169-majority-element) |
 | [0811-subdomain-visit-count](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
