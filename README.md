@@ -184,6 +184,7 @@ If you find this repository helpful:
 | [0804-unique-morse-code-words](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0804-unique-morse-code-words) |
 | [0811-subdomain-visit-count](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
+| [2262-total-appeal-of-a-string](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
@@ -242,6 +243,7 @@ If you find this repository helpful:
 | [0811-subdomain-visit-count](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
 | [0844-backspace-string-compare](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0844-backspace-string-compare) |
+| [2262-total-appeal-of-a-string](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
@@ -332,6 +334,7 @@ If you find this repository helpful:
 | [0410-split-array-largest-sum](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0410-split-array-largest-sum) |
 | [0647-palindromic-substrings](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0647-palindromic-substrings) |
 | [0792-number-of-matching-subsequences](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0792-number-of-matching-subsequences) |
+| [2262-total-appeal-of-a-string](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2262-total-appeal-of-a-string) |
 ## Greedy
 |  |
 | ------- |
