@@ -413,6 +413,7 @@ If you find this repository helpful:
 | [0066-plus-one](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0415-add-strings) |
 ## Divide and Conquer
 |  |
@@ -476,4 +477,8 @@ If you find this repository helpful:
 | ------- |
 | [0079-word-search](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0079-word-search) |
 | [1672-richest-customer-wealth](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/1672-richest-customer-wealth) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
