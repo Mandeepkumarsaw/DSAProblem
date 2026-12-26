@@ -164,6 +164,7 @@ If you find this repository helpful:
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1672-richest-customer-wealth](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/1672-richest-customer-wealth) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3483-unique-3-digit-even-numbers) |
+| [3842-toggle-light-bulbs](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -187,6 +188,7 @@ If you find this repository helpful:
 | [2262-total-appeal-of-a-string](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -386,6 +388,7 @@ If you find this repository helpful:
 | [0414-third-maximum-number](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0414-third-maximum-number) |
 | [0792-number-of-matching-subsequences](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0792-number-of-matching-subsequences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
@@ -407,6 +410,7 @@ If you find this repository helpful:
 | [0067-add-binary](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0415-add-strings) |
 | [0844-backspace-string-compare](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0844-backspace-string-compare) |
+| [3842-toggle-light-bulbs](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
