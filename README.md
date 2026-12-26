@@ -205,11 +205,13 @@ If you find this repository helpful:
 | ------- |
 | [0079-word-search](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0079-word-search) |
 | [0226-invert-binary-tree](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -415,6 +417,7 @@ If you find this repository helpful:
 | [0268-missing-number](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0415-add-strings) |
+| [0672-bulb-switcher-ii](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0672-bulb-switcher-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -441,6 +444,7 @@ If you find this repository helpful:
 | [0067-add-binary](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0672-bulb-switcher-ii) |
 ## Trie
 |  |
 | ------- |
