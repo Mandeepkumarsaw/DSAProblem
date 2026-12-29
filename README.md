@@ -165,6 +165,7 @@ If you find this repository helpful:
 | [1672-richest-customer-wealth](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/1672-richest-customer-wealth) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3483-unique-3-digit-even-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -197,6 +198,7 @@ If you find this repository helpful:
 | [0410-split-array-largest-sum](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0410-split-array-largest-sum) |
 | [0525-contiguous-array](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0560-subarray-sum-equals-k) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Tree
 |  |
 | ------- |
