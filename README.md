@@ -163,6 +163,7 @@ If you find this repository helpful:
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1672-richest-customer-wealth](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/1672-richest-customer-wealth) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3483-unique-3-digit-even-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -186,6 +187,7 @@ If you find this repository helpful:
 | [0804-unique-morse-code-words](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0804-unique-morse-code-words) |
 | [0811-subdomain-visit-count](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -249,6 +251,7 @@ If you find this repository helpful:
 | [0811-subdomain-visit-count](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
 | [0844-backspace-string-compare](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0844-backspace-string-compare) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
@@ -439,6 +442,7 @@ If you find this repository helpful:
 | [0169-majority-element](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0169-majority-element) |
 | [0811-subdomain-visit-count](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
