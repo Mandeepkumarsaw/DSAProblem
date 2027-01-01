@@ -272,6 +272,7 @@ If you find this repository helpful:
 | [0035-search-insert-position](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0410-split-array-largest-sum) |
@@ -495,4 +496,8 @@ If you find this repository helpful:
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
