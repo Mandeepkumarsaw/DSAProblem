@@ -188,6 +188,7 @@ If you find this repository helpful:
 | [0804-unique-morse-code-words](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0804-unique-morse-code-words) |
 | [0811-subdomain-visit-count](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2262-total-appeal-of-a-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/3483-unique-3-digit-even-numbers) |
@@ -252,6 +253,7 @@ If you find this repository helpful:
 | [0811-subdomain-visit-count](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0819-most-common-word) |
 | [0844-backspace-string-compare](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/0844-backspace-string-compare) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Mandeepkumarsaw/DSAProblem/tree/master/2262-total-appeal-of-a-string) |
